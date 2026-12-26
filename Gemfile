@@ -39,7 +39,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # image_processing 2.x no longer depends on an image library, so ruby-vips is listed explicitly.
 # Active Storage requires it and tolerates a missing libvips; Bundler's require would fail the boot.
 gem "ruby-vips", "~> 2.3", require: false
