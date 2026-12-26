@@ -135,6 +135,11 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Let Chrome for Testing start its sandbox
+        # Ubuntu blocks the user namespaces Chrome's sandbox needs unless Chrome has an AppArmor
+        # profile, and the Chrome for Testing build Selenium Manager downloads doesn't have one.
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
       - name: Run System Tests
         env:
           RAILS_ENV: test

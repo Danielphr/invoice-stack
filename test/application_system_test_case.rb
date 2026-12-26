@@ -1,6 +1,10 @@
 require "test_helper"
 
 class ApplicationSystemTestCase < ActionDispatch::SystemTestCase
+  # Capybara 3.40 resets the browser with a call Chrome 158 and later reject, so system tests run on
+  # Chrome 157, which Selenium Manager downloads. Remove the pin once a Capybara release supports them.
+  ENV["SE_BROWSER_VERSION"] ||= "157"
+
   driven_by :selenium, using: :headless_chrome, screen_size: [ 1400, 1000 ]
 
   # The default 2 seconds is tight on slower CI machines, or right after assets were recompiled.
