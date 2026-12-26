@@ -2,4 +2,6 @@
 # CVEs that are not relevant to the application can be enumerated on the ignore list below.
 
 ignore:
-  - CVE-THAT-DOES-NOT-APPLY
+  # pdf-reader is only in the test group, where it reads back PDFs the app generates itself, so it
+  # never parses untrusted files. Remove this once a patched version is released.
+  - GHSA-c435-jmvx-qpw9
