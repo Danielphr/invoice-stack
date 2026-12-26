@@ -34,7 +34,7 @@ Built with Ruby on Rails 8.1, PostgreSQL, Hotwire and Tailwind CSS.
 
 ## Running locally
 
-You need Ruby 4.0.7, PostgreSQL and libvips.
+You need Ruby 4.0.10, PostgreSQL and libvips.
 
 ```sh
 bin/setup
