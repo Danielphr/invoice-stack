@@ -78,5 +78,5 @@ group :test do
   gem "selenium-webdriver"
 
   # Read text back out of generated PDFs [https://github.com/yob/pdf-reader]
-  gem "pdf-reader", "~> 2.16"
+  gem "pdf-reader", "~> 2.18"
 end
